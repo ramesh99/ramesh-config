@@ -1,0 +1,12 @@
+build:
+  version: "2.0"
+
+
+accounts:
+  message: "Welcome to RameshBank accounts related QA APIs "
+  contactDetails:
+    name: "Pradeep Goud - QA Lead"
+    email: "pradeep@rameshbank.com"
+  onCallSupport:
+    - (444) 239-1234
+    - (444) 332-1345

@@ -1,0 +1,12 @@
+build:
+  version: "1.0"
+
+
+accounts:
+  message: "Welcome to RameshBank accounts related Prod APIs "
+  contactDetails:
+    name: "Mahesh Goud - Product Owner"
+    email: "mahi@rameshbank.com"
+  onCallSupport:
+    - (666) 599-1234
+    - (666) 532-1345

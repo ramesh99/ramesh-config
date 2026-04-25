@@ -1,0 +1,11 @@
+build:
+  version: "3.0"
+
+loans:
+  message: "Welcome to RameshBank loans related local APIs "
+  contactDetails:
+    name: "Shiva - Developer"
+    email: "shiva@rameshbank.com"
+  onCallSupport:
+    - (452) 456-2176-
+    - (546) 764-8934

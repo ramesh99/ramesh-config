@@ -1,0 +1,11 @@
+build:
+  version: "2.0"
+
+cards:
+  message: "Welcome to RameshBank cards related QA APIs "
+  contactDetails:
+    name: "Keerthi - QA Lead"
+    email: "keerthi@rameshbank.com"
+  onCallSupport:
+    - (310) 875-4367
+    - (201) 236-1267
